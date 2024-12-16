@@ -41,8 +41,8 @@ public class CustomLanguageHandler implements LanguageProvider {
         Map<String, String> deTranslations = new HashMap<>();
         deTranslations.put("greeting", "Hallo, %s!");
 
-        translations.put("en", enTranslations);
-        translations.put("de", deTranslations);
+        translations.put("en_US", enTranslations);
+        translations.put("de_DE", deTranslations);
     }
 
     @Override
