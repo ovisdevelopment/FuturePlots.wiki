@@ -47,13 +47,12 @@ public class CustomLanguageHandler implements LanguageProvider {
 
     @Override
     public String message(String locale, String key, Object... replacements) {
-        // Standard-Locale, falls nicht gefunden
+       
         Map<String, String> localeTranslations = translations.getOrDefault(locale, translations.get("en"));
 
-        // Übersetzung anhand des Schlüssels abrufen
+
         String template = localeTranslations.getOrDefault(key, key);
 
-        // Platzhalter durch Ersatzwerte ersetzen
         return String.format(template, replacements);
     }
 }
