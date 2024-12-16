@@ -48,7 +48,7 @@ public class CustomLanguageHandler implements LanguageProvider {
     @Override
     public String message(String locale, String key, Object... replacements) {
        
-        Map<String, String> localeTranslations = translations.getOrDefault(locale, translations.get("en"));
+        Map<String, String> localeTranslations = translations.getOrDefault(locale, translations.get("en_US"));
 
 
         String template = localeTranslations.getOrDefault(key, key);
