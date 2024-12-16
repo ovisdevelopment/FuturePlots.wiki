@@ -56,15 +56,5 @@ public class CustomLanguageHandler implements LanguageProvider {
         // Platzhalter durch Ersatzwerte ersetzen
         return String.format(template, replacements);
     }
-
-    public static void main(String[] args) {
-        CustomLanguageHandler handler = new CustomLanguageHandler();
-        handler.init();
-
-        // Test-Ausgaben
-        System.out.println(handler.message("en", "greeting", "John")); // Ausgabe: Hello, John!
-        System.out.println(handler.message("de", "greeting", "Hans")); // Ausgabe: Hallo, Hans!
-        System.out.println(handler.message("fr", "greeting", "Jean")); // Ausgabe: Hello, Jean! (Fällt auf Standard zurück)
-    }
 }
 ```
