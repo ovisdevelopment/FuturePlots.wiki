@@ -4,7 +4,7 @@ Flags are special settings that allow players to perform specific actions on a p
 
 An example of a flag is the "break" flag, which controls whether players are allowed to break blocks on a plot.
 
-## Flags
+## Available flags
 - break
 - place
 - pvp
